@@ -17,8 +17,11 @@ public class Responder
      * Construct a Responder - nothing to do
      */
     public Responder()
-    
     {
+        random = new Random();
+        responses = new ArrayList<>();
+        responseMap = new HashMap<>();
+        
     }
 
     /**
@@ -29,5 +32,6 @@ public class Responder
     {
         return "That sounds interesting. Tell me more...";
     }
+    private void 
 }
 
