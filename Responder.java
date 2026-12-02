@@ -10,6 +10,9 @@ import java.util.ArrayList;
  */
 public class Responder
 {
+    private Random random;
+    private ArrayList<String> responses;
+    private HashMap<String, String> responseMap;
     /**
      * Construct a Responder - nothing to do
      */
