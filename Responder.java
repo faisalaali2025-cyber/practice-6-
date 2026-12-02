@@ -1,4 +1,6 @@
 import java.util.HashMap;
+import java.util.Random;
+import java.util.ArrayList;
 /**
  * The responder class represents a response generator object.
  * It is used to generate an automatic response to an input string.
@@ -12,6 +14,7 @@ public class Responder
      * Construct a Responder - nothing to do
      */
     public Responder()
+    
     {
     }
 
