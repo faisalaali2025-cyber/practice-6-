@@ -32,6 +32,19 @@ public class Responder
     {
         return "That sounds interesting. Tell me more...";
     }
-    private void 
+    private void fillResponsesMap() 
+    {
+        responseMap.put("tell me" ,  "more");
+        responseMap.put("that sounds" ,  "interesting");
+        responseMap.put("whats your" ,  "name");
+        responseMap.put("my name" , "is this");
+        responseMap.put("hello" , "how are you");
+        responseMap.put("system" , "crash");
+    }
+    
+    private String pickDefaultResponse() {
+        int index = random.nextInt(responses.size());
+        return responses.get(index);
+    }
 }
 
